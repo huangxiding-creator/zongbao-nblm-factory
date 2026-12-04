@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zongbao NBLM Factory - 隐私政策</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #1d4ed8;
+      --code-bg: #f3f4f6;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background-color: var(--bg);
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 32px 28px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      line-height: 1.3;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.15rem;
+      line-height: 1.4;
+      color: var(--text);
+    }
+    p {
+      margin: 0 0 12px;
+    }
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      word-break: break-all;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      body {
+        padding: 12px 10px;
+      }
+      main {
+        padding: 20px 16px;
+      }
+      h1 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Zongbao NBLM Factory 隐私政策</h1>
+      <p class="meta">生效日期：2026-12-04</p>
+    </header>
+
+    <section>
+      <h2>1. 适用范围</h2>
+      <p>
+        本隐私政策适用于内部工具 <strong>Zongbao NBLM Factory</strong>。本工具仅由账号所有者本人使用，通过 Google 官方 Notebook API（Gemini Notebook API，Public Preview）与所有者自己的 NotebookLM 账号交互；没有面向其它用户的登录或注册功能。
+      </p>
+    </section>
+
+    <section>
+      <h2>2. 访问的 Google 用户数据及原因</h2>
+      <p>本工具仅请求以下两项 Google OAuth 权限范围：</p>
+      <ul>
+        <li>
+          <code>https://www.googleapis.com/auth/notebook</code>：用于读写账号所有者自己账号下的笔记本与资料源，以便完成研究报告的资料入库、内容检索与生成。
+        </li>
+        <li>
+          <code>https://www.googleapis.com/auth/cloud-platform</code>：用于标明所属 Google Cloud 项目，以便正常使用 API 配额。
+        </li>
+      </ul>
+      <p>
+        本工具不请求、不访问 Gmail、Google Drive、通讯录等其它 Google 用户数据。
+      </p>
+    </section>
+
+    <section>
+      <h2>3. 数据的使用、存储与保存期限</h2>
+      <ul>
+        <li><strong>用途</strong>：所访问的数据仅用于研究报告的资料入库、内容检索与生成。</li>
+        <li><strong>存储位置</strong>：处理结果保存在运营方自己的电脑上。</li>
+        <li><strong>保存期限</strong>：处理用的笔记本是临时件，任务完成后按运营方的规则移除。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. 数据共享与出售</h2>
+      <p>
+        本工具不出售任何数据，也不将数据共享给任何第三方。
+      </p>
+    </section>
+
+    <section>
+      <h2>5. 撤回授权</h2>
+      <p>使用者可随时通过以下任一方式撤回对本工具的授权：</p>
+      <ul>
+        <li>
+          前往 Google 账号的第三方应用管理页（<a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>），找到 <strong>Zongbao NBLM Factory</strong> 并移除其访问权限；
+        </li>
+        <li>
+          联系运营方吊销对应的 OAuth 客户端。
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. 联系方式</h2>
+      <ul>
+        <li>运营方：总包智库研究报告平台</li>
+        <li>官网：<a href="http://47.120.43.20:8885" rel="noopener noreferrer">http://47.120.43.20:8885</a></li>
+        <li>联系邮箱：<code>ducquangrjof at gmail dot com</code></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. 政策更新方式</h2>
+      <p>
+        如本隐私政策发生变更，运营方将在本页面发布更新后的内容，并更新页面顶部的生效日期。
+      </p>
+    </section>
+
+    <footer>
+      <p><a href="./index.html">返回应用说明页</a> · Zongbao NBLM Factory</p>
+    </footer>
+  </main>
+</body>
+</html>
